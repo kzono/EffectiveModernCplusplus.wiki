@@ -1,6 +1,6 @@
 # Welcome to the EffectiveModernCplusplus wiki!
 
-# 第1章　型推論
+# [[第1章　型推論|text_chapter01]]
 # 第2章　auto
 # 第3章 現代のC++への移行
 # 第4章 スマートポインタ
